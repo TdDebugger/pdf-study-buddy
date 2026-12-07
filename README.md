@@ -18,3 +18,5 @@ An AI-powered study assistant built with **Python**, **Streamlit**, **ChromaDB**
    ```bash
    git clone [https://github.com/TdTheRealOne/pdf-study-buddy.git](https://github.com/TdDebugger/pdf-study-buddy.git)
    cd pdf-study-buddy
+
+   App Link: https://pdf-study-buddy-8zptsa9vzytb4hapf3sodt.streamlit.app/
