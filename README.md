@@ -21,4 +21,7 @@ An AI-powered study assistant built with **Python**, **Streamlit**, **ChromaDB**
 
 ## Application Link ##
 Public App Link :  https://pdf-study-buddy-8zptsa9vzytb4hapf3sodt.streamlit.app/
+
+
+
 **This app can be accessed through this public link 
